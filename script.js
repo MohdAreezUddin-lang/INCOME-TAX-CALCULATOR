@@ -23,7 +23,7 @@ form.addEventListener(`submit` , (e) => {
     yearly_income.textContent = `Your yearly income is : ${yearly}`
 
     // Calculate tax
-    if(yearly === 300000){
+    if(yearly <= 300000){
         tax.textContent = `TAX TO BE PAID : none`;
     }
     else if(yearly > 300000){
